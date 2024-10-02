@@ -22,7 +22,7 @@ app.use("/admin", AdminRoute);
 app.use("/user", userRoute);
 
 const PORT = process.env.PORT || 4000;
-const MONGODB_URI = process.env.MONGODB_URI || "mongodb+srv://kulkarniapurva132:MQZTBJcGGNG07ttD@petcluster.wbcswbs.mongodb.net/petdb?retryWrites=true&w=majority&appName=PetCluster";
+const MONGODB_URI = process.env.MONGODB_URI || "mongodb://localhost:27017";
 
 mongoose
   .connect(MONGODB_URI, {
